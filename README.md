@@ -1,2 +1,2 @@
 # python-fundamentals-yat
-Add Python fundamentals exercises
+Add Python fundamentals exercises : YAT Learing Center
